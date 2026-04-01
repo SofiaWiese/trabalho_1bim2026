@@ -1,0 +1,57 @@
+body{
+    background-color: rgb(197, 197, 122);
+
+}
+
+.card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    background-color: rgb(255, 255, 255);
+    width: 350px;
+    padding: 20px;
+    margin: 40px;
+    color: black;
+    border: 0cap;
+    border-radius: 30px;
+}
+
+.cards_galeria{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.cards_sorteio{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.button{
+    background-color: rgb(110, 110, 26);
+    padding: 12px 24px;
+    font-size: 16px;
+    color: white;
+    border-radius: 8px;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.ganhador{
+    padding: 20px;
+}
+
+.imagem{
+    width: 300px;
+    border-radius: 30px;
+    margin: 20px;
+}
